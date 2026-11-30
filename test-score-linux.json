@@ -1,9 +1,9 @@
 {
   "protocol": "dase7506-sql-repair-v1",
   "n": 240,
-  "correct": 187,
-  "accuracy": 77.91666666666667,
-  "mean_tool_calls": 8.0,
+  "correct": 190,
+  "accuracy": 79.16666666666667,
+  "mean_tool_calls": 7.991666666666666,
   "per_question": [
     {
       "id": "test-a1c138edcf2741fa",
@@ -641,7 +641,7 @@
           "error": null
         },
         {
-          "passed": false,
+          "passed": true,
           "error": null
         },
         {
@@ -1071,18 +1071,18 @@
     },
     {
       "id": "test-43689cbe73aa8738",
-      "passed": true,
+      "passed": false,
       "cases": [
         {
           "passed": true,
           "error": null
         },
         {
-          "passed": true,
+          "passed": false,
           "error": null
         },
         {
-          "passed": true,
+          "passed": false,
           "error": null
         }
       ],
@@ -1390,7 +1390,7 @@
           "error": null
         }
       ],
-      "tool_calls": 8
+      "tool_calls": 7
     },
     {
       "id": "test-58731b57f02d3518",
@@ -1451,7 +1451,7 @@
     },
     {
       "id": "test-a9601bc8da0bfa57",
-      "passed": false,
+      "passed": true,
       "cases": [
         {
           "passed": true,
@@ -1462,7 +1462,7 @@
           "error": null
         },
         {
-          "passed": false,
+          "passed": true,
           "error": null
         }
       ],
@@ -1527,18 +1527,18 @@
     },
     {
       "id": "test-70b6504ede766492",
-      "passed": false,
+      "passed": true,
       "cases": [
         {
-          "passed": false,
+          "passed": true,
           "error": null
         },
         {
-          "passed": false,
+          "passed": true,
           "error": null
         },
         {
-          "passed": false,
+          "passed": true,
           "error": null
         }
       ],
@@ -1736,18 +1736,18 @@
     },
     {
       "id": "test-e862c7ba561007a4",
-      "passed": true,
+      "passed": false,
       "cases": [
         {
-          "passed": true,
+          "passed": false,
           "error": null
         },
         {
-          "passed": true,
+          "passed": false,
           "error": null
         },
         {
-          "passed": true,
+          "passed": false,
           "error": null
         }
       ],
@@ -1979,7 +1979,7 @@
           "error": null
         }
       ],
-      "tool_calls": 8
+      "tool_calls": 7
     },
     {
       "id": "test-d7824905d10995a3",
@@ -2819,18 +2819,18 @@
     },
     {
       "id": "test-7574831b0d7f970e",
-      "passed": false,
+      "passed": true,
       "cases": [
         {
-          "passed": false,
+          "passed": true,
           "error": null
         },
         {
-          "passed": false,
+          "passed": true,
           "error": null
         },
         {
-          "passed": false,
+          "passed": true,
           "error": null
         }
       ],
@@ -3807,18 +3807,18 @@
     },
     {
       "id": "test-4b536289723933f4",
-      "passed": false,
+      "passed": true,
       "cases": [
         {
           "passed": true,
           "error": null
         },
         {
-          "passed": false,
+          "passed": true,
           "error": null
         },
         {
-          "passed": false,
+          "passed": true,
           "error": null
         }
       ],
@@ -4244,14 +4244,14 @@
     },
     {
       "id": "test-b61fd5f32241bb53",
-      "passed": false,
+      "passed": true,
       "cases": [
         {
           "passed": true,
           "error": null
         },
         {
-          "passed": false,
+          "passed": true,
           "error": null
         },
         {
@@ -4573,6 +4573,6 @@
   "references_sha256": "8be5f2746ee324d6b4b880dd84a2f8de56fa540af08e93842c0476adec581506",
   "scorer_sha256": "87870af26173fbe6d8994e4de179fb272ef1fadf7dcaafc2e7b4c814c61ec95b",
   "executor_sha256": "4ecc3839728d68bd83f0d2a52cdd8392fd76dbaec3e54a19422118dee587b471",
-  "predictions_sha256": "79107c54c779b71746238bd4bcbf08f3fc8e7b92be00b3d501814843e5e7e359",
-  "scoring_seconds": 22.84813238000001
+  "predictions_sha256": "7bc722186d24ac65e7339f9b999d6aa24e269b663d64f3d385536c031e59cdbc",
+  "scoring_seconds": 18.967232723
 }
