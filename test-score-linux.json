@@ -1,8 +1,8 @@
 {
   "protocol": "dase7506-sql-repair-v1",
   "n": 240,
-  "correct": 190,
-  "accuracy": 79.16666666666667,
+  "correct": 194,
+  "accuracy": 80.83333333333333,
   "mean_tool_calls": 7.991666666666666,
   "per_question": [
     {
@@ -197,14 +197,14 @@
     },
     {
       "id": "test-61c75796a8275815",
-      "passed": true,
+      "passed": false,
       "cases": [
         {
           "passed": true,
           "error": null
         },
         {
-          "passed": true,
+          "passed": false,
           "error": null
         },
         {
@@ -425,14 +425,14 @@
     },
     {
       "id": "test-b496cf1fb5c3bbcc",
-      "passed": false,
+      "passed": true,
       "cases": [
         {
           "passed": true,
           "error": null
         },
         {
-          "passed": false,
+          "passed": true,
           "error": null
         },
         {
@@ -577,14 +577,14 @@
     },
     {
       "id": "test-cd72991919cf7fa2",
-      "passed": true,
+      "passed": false,
       "cases": [
         {
           "passed": true,
           "error": null
         },
         {
-          "passed": true,
+          "passed": false,
           "error": null
         },
         {
@@ -1071,18 +1071,18 @@
     },
     {
       "id": "test-43689cbe73aa8738",
-      "passed": false,
+      "passed": true,
       "cases": [
         {
           "passed": true,
           "error": null
         },
         {
-          "passed": false,
+          "passed": true,
           "error": null
         },
         {
-          "passed": false,
+          "passed": true,
           "error": null
         }
       ],
@@ -2667,7 +2667,7 @@
     },
     {
       "id": "test-e39ffe4c0093d469",
-      "passed": false,
+      "passed": true,
       "cases": [
         {
           "passed": true,
@@ -2678,7 +2678,7 @@
           "error": null
         },
         {
-          "passed": false,
+          "passed": true,
           "error": null
         }
       ],
@@ -3294,18 +3294,18 @@
     },
     {
       "id": "test-1f97cc01728786b5",
-      "passed": false,
+      "passed": true,
       "cases": [
         {
           "passed": true,
           "error": null
         },
         {
-          "passed": false,
+          "passed": true,
           "error": null
         },
         {
-          "passed": false,
+          "passed": true,
           "error": null
         }
       ],
@@ -3408,14 +3408,14 @@
     },
     {
       "id": "test-8279805a0c470bed",
-      "passed": false,
+      "passed": true,
       "cases": [
         {
           "passed": true,
           "error": null
         },
         {
-          "passed": false,
+          "passed": true,
           "error": null
         },
         {
@@ -3453,7 +3453,7 @@
           "error": null
         },
         {
-          "passed": true,
+          "passed": false,
           "error": null
         },
         {
@@ -3693,7 +3693,7 @@
     },
     {
       "id": "test-640483e38a8ea5d0",
-      "passed": false,
+      "passed": true,
       "cases": [
         {
           "passed": true,
@@ -3704,7 +3704,7 @@
           "error": null
         },
         {
-          "passed": false,
+          "passed": true,
           "error": null
         }
       ],
@@ -4573,6 +4573,6 @@
   "references_sha256": "8be5f2746ee324d6b4b880dd84a2f8de56fa540af08e93842c0476adec581506",
   "scorer_sha256": "87870af26173fbe6d8994e4de179fb272ef1fadf7dcaafc2e7b4c814c61ec95b",
   "executor_sha256": "4ecc3839728d68bd83f0d2a52cdd8392fd76dbaec3e54a19422118dee587b471",
-  "predictions_sha256": "7bc722186d24ac65e7339f9b999d6aa24e269b663d64f3d385536c031e59cdbc",
-  "scoring_seconds": 18.967232723
+  "predictions_sha256": "d6b0666f4f02ccddf82fe2fdf8d21b31b157f3272238f40471e34f6630d5eae5",
+  "scoring_seconds": 22.983588777999998
 }
